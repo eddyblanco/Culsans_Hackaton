@@ -1,0 +1,349 @@
+Modelo: anthropic/claude-sonnet-5-5 | embeddings: BAAI/bge-m3 | max-steps=18 max-cost=$1.5
+# Informe de auditoría Culsans — `2012.13427_20261208-220531`
+
+## ⚪ Inconcluso (`inconclusive`)
+
+**Confianza global:** 0.19
+**Auditoría completa:** no
+**Bibliografía verificada de forma suficiente:** no
+
+| Métrica | Valor |
+|---|---|
+| Cobertura de afirmaciones críticas (≥0.75) | `███░░░░░░░░░░░░░░░░░ 17%` |
+| Cobertura de afirmaciones verificadas | `█░░░░░░░░░░░░░░░░░░░ 7%` |
+| Contraste con fuentes externas | `███████████████░░░░░ 73%` |
+
+### Juicio ejecutivo
+
+El documento es una revisión conceptual (tipo entrada de enciclopedia o capítulo) sobre reproducibilidad y replicabilidad en flujos de trabajo científicos. Su tesis es no elegir ni crear una definición nueva y centrarse en el «cómo» lograr las 'Rs' (requisitos no funcionales). La auditoría no refuta ninguna afirmación: no hay contradicciones registradas ni citas fantasma, retractadas o tergiversadas. Pero tampoco logra respaldar de forma suficiente las afirmaciones nucleares. Solo una afirmación (clm_e19c94740f33, sobre el intercambio de significados entre los enfoques 2 y 3) alcanza un estado de soporte parcial. Las demás quedan en evidencia insuficiente o sin verificar, con una masa de incertidumbre alta (superior a 0.40 en todas las que tienen evaluación). La auditoría terminó por presupuesto duro (paso 18 de 18), de modo que la falta de soporte refleja cobertura incompleta de la verificación y no evidencia en contra. El dictamen es «inconclusive» por insuficiencia de evidencia, no por entropía elevada: la entropía es baja o moderada en todas las afirmaciones evaluadas.
+
+### Evaluación metodológica
+
+Auditoría bibliográfica: 0 citas fantasma, 0 retractadas y 0 tergiversadas. Hay 5 fuentes de literatura gris sin indexar pero con URL comprobada, y 0 fuentes grises sin verificar. Según las reglas de la auditoría, esto no es una cita fantasma y no degrada el veredicto. Sin embargo, el perfil señala que los segmentos no contienen lista de referencias, por lo que las atribuciones a Barba 2018, National Academies 2019, Peng 2011, Sandve et al. 2013 y Cohen-Boulakia et al. 2017 no pudieron contrastarse directamente con una bibliografía. Metodología del documento: es una revisión narrativa sin criterios declarados de selección de fuentes ni protocolo de revisión, y no aporta datos, experimentos ni resultados empíricos propios que auditar. Esto es una limitación de diseño, no una falacia grave. Integridad estructural: structure_confidence es 0.4. Las etiquetas de sección parecen asignadas automáticamente, la numeración de secciones es incoherente, las listas de ACM y Peng están truncadas (solo aparecen DTDE y Full Replication) y hay segmentos duplicados. Esto reduce la capacidad de comprobar afirmaciones que dependen de esas enumeraciones, en particular clm_652ae15c7b78, que invoca «las 3 categorías de ACM». Hay además una afirmación que los autores admiten sin respaldo explícito (clm_35a1de4bffc8, uso limitado de sistemas de flujo de trabajo), lo que es una limitación declarada del texto. En conjunto, no hay evidencia de problemas bibliográficos graves, pero el soporte probatorio verificado es insuficiente para calificar la tesis como sólida.
+
+## Afirmaciones
+
+| # | Estado | Confianza | Criticidad | Afirmación |
+|---|---|---|---|---|
+| 1 | insufficient_evidence | 0.38 | 0.95 | En lugar de elegir una definición existente de reproducibilidad o crear una nueva, el doc… |
+| 2 | insufficient_evidence | 0.38 | 0.90 | Centrarse en los requisitos no funcionales (el cómo de las 'Rs') permite un consenso cien… |
+| 3 | partially_supported | 0.45 | 0.80 | Los enfoques 2 y 3 de definición intercambian los significados de reproducibilidad y repl… |
+| 4 | insufficient_evidence | 0.44 | 0.80 | Existe un aspecto común a todas las interpretaciones de reproducibilidad y replicabilidad… |
+| 5 | insufficient_evidence | 0.02 | 0.75 | Las 'Rs' siempre caen en una de las 3 categorías de ACM, por lo que la forma de obtener r… |
+| 6 | insufficient_evidence | 0.04 | 0.75 | El documento observa consenso sobre cómo lograr reproducibilidad o replicabilidad pese a … |
+| 7 | insufficient_evidence | 0.42 | 0.70 | Sandve et al. (2013) proponen 10 reglas para el diseño de flujos de trabajo que aseguren … |
+| 8 | insufficient_evidence | 0.01 | 0.70 | En informática, lograr las 'Rs' implica liberar datos y código, por lo que el documento s… |
+| 9 | insufficient_evidence | 0.13 | 0.65 | Reproducibilidad y replicabilidad se han definido desde al menos cuatro perspectivas dist… |
+| 10 | insufficient_evidence | 0.06 | 0.55 | Cohen-Boulakia et al. (2017) examinaron sistemas de flujo de trabajo populares (Taverna, … |
+| 11 | insufficient_evidence | 0.00 | 0.50 | Los autores afirman, sin respaldo explícito, que una parte significativa de la comunidad … |
+| 12 | insufficient_evidence | 0.00 | 0.50 | En el desarrollo inicial de los sistemas de flujo de trabajo científico, las 'Rs' no se i… |
+| 13 | insufficient_evidence | 0.02 | 0.45 | A diferencia de los lenguajes de scripting de propósito general, los sistemas de flujo de… |
+| 14 | insufficient_evidence | 0.00 | 0.40 | La liberación de datos y código contribuye a las 'Rs' y da a los investigadores crédito e… |
+| 15 | insufficient_evidence | 0.00 | 0.35 | Plataformas recientes como Whole Tale consideran y promueven las 'Rs' como componente cen… |
+
+## Contradicciones
+
+_Ninguna registrada._
+
+## Bibliografía
+
+| Referencia | Existencia | Integridad | Fidelidad | Acceso | Severidad |
+|---|---|---|---|---|---|
+| Assante, M., Candela, L., Castelli, D. and Tani, A. (2016). Are Scien… | resolved_fuzzy | clean | not_checked | metadata_only | — |
+| Association for Computing Machinery (2016). Artifact Review and Badgi… | unindexed_gray_literature | unknown | not_checked | unavailable | low |
+| Association for Computing Machinery (2020). Artifact Review and Badgi… | ambiguous | clean | not_checked | metadata_only | — |
+| Baker, M. (2016). Reproducibility crisis. Nature, 533(26), 353-66. | resolved_fuzzy | clean | not_checked | metadata_only | — |
+| Barba, L. A. (2018). Terminologies for Reproducible Research. CoRR, a… | ambiguous | clean | not_checked | metadata_only | — |
+| Bechhofer, S., Buchan, I., De Roure, D., Missier, P., Ainsworth, J., … | resolved_exact | clean | not_checked | metadata_only | — |
+| Callaghan, S., Donegan, S., Pepler, S., Thorley, M., Cunningham, N., … | resolved_exact | clean | not_checked | metadata_only | — |
+| Chard Kyle, Gaffney Niall, Hategan Mihael, Kowalik Kacper, Ludäscher … | resolved_fuzzy | clean | not_checked | metadata_only | — |
+| 778. https://doi.org/10.3233/APC200107 | resolved_exact | clean | not_checked | metadata_only | — |
+| Claerbout, J. F. and M. Karrenbach. (1992). Electronic documents give… | resolved_exact | clean | not_checked | metadata_only | — |
+| Cohen-Boulakia, S., Belhajjame, K., Collin, O., Chopard, J., Froideva… | resolved_exact | clean | unverifiable_paywall | metadata_only | — |
+| Davidson, S., Cohen-Boulakia, S., Eyal, A., Ludäscher, B., McPhillips… | ambiguous | clean | unverifiable_paywall | metadata_only | — |
+| Drummond, C. (2009). Replicability is not reproducibility: nor is it … | unindexed_gray_literature | unknown | not_checked | unavailable | low |
+| Goble, C. (2016). What is Reproducibility? The R* Brouhaha. In Reprod… | unindexed_gray_literature | unknown | not_checked | unavailable | low |
+| Goodman, S. N., Fanelli, D., & Ioannidis, J. P. A. (2016). What does … | resolved_exact | clean | not_checked | metadata_only | — |
+| Hull, D., Wolstencroft, K., Stevens, R., Goble, C., Pocock, M. R., Li… | resolved_exact | clean | not_checked | metadata_only | — |
+| Jasny BR, Chin G, Chong L, Vignieri S. Data replication & reproducibi… | ambiguous | clean | not_checked | metadata_only | — |
+| Jupyter, P., Bussonnier, M., Forde, J., Freeman, J., Granger, B., Hea… | resolved_exact | clean | not_checked | metadata_only | — |
+| Kluyver Thomas, Ragan-Kelley Benjamin, Perez Fernando, Granger Brian,… | resolved_fuzzy | clean | not_checked | metadata_only | — |
+| Ludäscher, B., Altintas, I., Berkley, C., Higgins, D., Jaeger, E., Jo… | resolved_exact | clean | not_checked | metadata_only | — |
+| McNutt, M. (2014). Reproducibility. Science, 343(6168), 229 LP – 229.… | resolved_exact | clean | not_checked | metadata_only | — |
+| McPhillips, T., Bowers, S., Zinn, D., & Ludäscher, B. (2009). Scienti… | resolved_exact | clean | not_checked | metadata_only | — |
+| Miceli, S. (2019, September 3). Reproducibility and Replicability in … | ambiguous | clean | not_checked | metadata_only | — |
+| National Academies of Sciences, Engineering, and Medicine. 2019. Repr… | ambiguous | clean | not_checked | metadata_only | — |
+| Oinn, T., Addis, M., Ferris, J., Marvin, D., Senger, M., Greenwood, M… | resolved_exact | clean | not_checked | metadata_only | — |
+| Open Science Collaboration. (2012). An Open, Large-Scale, Collaborati… | ambiguous | clean | not_checked | metadata_only | — |
+| Peng, R. D. (2009). Reproducible research and Biostatistics. Biostati… | resolved_exact | clean | not_checked | metadata_only | — |
+| Peng, R. D. (2011). Reproducible Research in Computational Science. S… | resolved_exact | clean | not_checked | metadata_only | — |
+| Plesser, H. E. (2018). Reproducibility vs. Replicability: A Brief His… | resolved_exact | clean | overstated | full_text | — |
+| Sandve, G. K., Nekrutenko, A., Taylor, J., & Hovig, E. (2013). Ten Si… | resolved_exact | clean | faithful | full_text | — |
+| Stodden V. (2011). Trust your science? Open your data and code. Amsta… | unindexed_gray_literature | unknown | not_checked | unavailable | low |
+| Stodden V. (2013). Resolving irreproducibility in empirical and compu… | unindexed_gray_literature | unknown | not_checked | unavailable | low |
+| Stodden, V. (2015). Reproducing Statistical Results. Annual Review of… | resolved_exact | clean | not_checked | metadata_only | — |
+| Walters, W. P. (2013). Modeling, Informatics, and the Quest for Repro… | resolved_exact | clean | not_checked | metadata_only | — |
+
+Métricas: ghost_citations_count=0, retracted_citations_count=0, misrepresented_citations_count=0, unindexed_gray_literature_count=5, unverified_gray_source_count=0
+
+## Preguntas abiertas
+
+- Las afirmaciones nucleares de mayor criticidad (clm_f367ac3e19b3, clm_ded6065af455, clm_4bade65f38ab) conservan una masa de incertidumbre superior a 0.40. Se requiere verificación adicional para confirmar la tesis central de enfocarse en el «cómo» y la existencia de un aspecto común entre interpretaciones.
+- Se requiere contrastar con las fuentes primarias, cuya lista de referencias no figura en los segmentos, las atribuciones a Barba 2018, National Academies 2019, Peng 2011, Sandve et al. 2013 y Cohen-Boulakia et al. (2017). Esto afecta a clm_e708006f23c4, clm_475a702cadeb y clm_f15cfa43982a.
+- No se verificó si las 'Rs' caen siempre en alguna de las 3 categorías de ACM (clm_652ae15c7b78), porque el texto disponible solo conserva la categoría DTDE. Faltan las categorías truncadas de ACM y de Peng para evaluar la exhaustividad de la clasificación.
+- Cuatro afirmaciones (clm_35a1de4bffc8, clm_fc8dc8953a45, clm_0eacb8203bf6 y clm_78312c17dd00) no llegaron a verificarse. Queda abierto si el uso limitado de sistemas de flujo de trabajo, la ausencia inicial de las 'Rs' entre los requisitos, el incentivo de crédito por compartir datos y código, y el papel de Whole Tale cuentan con respaldo en la literatura.
+- La afirmación sobre el registro automático de procedencia en los sistemas de flujo de trabajo frente a los lenguajes de scripting (clm_af94533b4fe9) carece de soporte técnico verificado. Se necesitarían fuentes que comparen ambos enfoques.
+- El supuesto progreso reciente en la liberación de datos y código, y el consenso sobre el «cómo» (clm_5a5b7d0fda0f, clm_b4a79410963a), no se apoyan en datos cuantitativos. Falta evidencia empírica sobre tasas de adopción o de reproducibilidad lograda.
+- El documento no declara metodología de revisión ni criterios de selección de fuentes, por lo que no se puede descartar un sesgo de selección en la presentación de las cuatro perspectivas de definición.
+
+## Notas del crítico
+
+- Parada por presupuesto duro (paso 18 de 18, 98513 tokens). Es probable que parte de la verificación haya quedado incompleta, en particular las cuatro afirmaciones sin evaluación epistémica. Las brechas reflejan limitaciones de cobertura de esta auditoría.
+- La structure_confidence del perfil es baja (0.4). Las etiquetas de sección parecen asignadas automáticamente, la numeración de secciones es incoherente, las listas de ACM y Peng están truncadas y hay segmentos duplicados o solapados. Esto puede haber afectado la segmentación, el anclaje de evidencias y las evaluaciones.
+- El expediente no incluye lista de referencias en los segmentos, por lo que no se pudieron contrastar las citas con sus fuentes. La ausencia de citas fantasma, retractadas o tergiversadas se refiere a lo comprobable y no garantiza la exactitud de todas las atribuciones.
+- Las 5 fuentes de literatura gris sin indexar tienen URL comprobada. Conforme a las reglas, no se tratan como citas fantasma ni degradan el veredicto.
+- La ausencia de contradicciones registradas no equivale a consistencia confirmada. Ausencia de evidencia no es evidencia de ausencia, y ninguna afirmación se ha tratado como refutada.
+- El expediente no indica si hubo textos de acceso restringido (paywalls) que limitaran la recuperación de fuentes primarias. Esta posibilidad no puede descartarse como factor de la baja cobertura probatoria.
+- Es un documento conceptual sin datos ni experimentos propios. Muchas afirmaciones son interpretativas o descriptivas del contenido del texto, y su contrastación con evidencia externa es intrínsecamente más difícil. La etiqueta «inconclusive» refleja la limitación de la verificación y no un juicio negativo sobre la calidad del documento.
+- Las confianzas y los estados finales de cada afirmación los fija el código a partir de Dempster-Shafer. Esta redacción solo aporta la justificación cualitativa y una propuesta de etiqueta global que el código puede corregir. Los estados «unverified» se mapearon a «insufficient_evidence» por restricción del esquema.
+- Parada por presupuesto duro (step 18 >= max_steps 18): la cobertura puede ser incompleta.
+- structure_confidence=0.40 < 0.6: inconsistencias de formato degradadas a aviso.
+- 27 referencias con solo metadatos (metadata_only); fidelidad de atribucion no comprobable: ref_d02c94dfa25d, ref_243f616237c4, ref_242a1c5afc77, ref_34ac26fd875f, ref_ff9177a51ec5, ref_0fddf2ff9e1c, ref_c20833b45c29, ref_3ff00e4aad0b ...
+- 5 referencias de literatura gris no indexada con URL comprobada (severidad baja).
+
+## Ejecución
+
+- Parada: `hard_budget` — step 18 >= max_steps 18
+- Pasos: 18 · Tokens: 114093 · Coste: $0.6443 de $1.5
+
+## Anexo: DAG de trazabilidad
+
+```
+ 0 ingestion            hash_and_parse             read      <- (raíz) | Documento f8d423e113b7... -> 59 segmentos
+ 0 ingestion            infer_structure            transform <- evt_104d97781887 | Perfil: other, structure_confidence=0.40
+ 0 ingestion            alt_reader_skipped         read      <- evt_87ce524907b9 | structure_confidence < 0.45 y sin segundo lector instalado (pip install -e .[readers]); se omite
+ 0 planner_router       extract_claims             transform <- evt_87ce524907b9 | 15 afirmaciones extraidas y ancladas
+ 0 bibliography         extract_references         transform <- evt_9246ceb098f4 | 34 referencias extraidas
+ 0 bibliography         link_citation_context      transform <- evt_d8f7aa9378f0 | 5 afirmaciones enlazadas a referencias
+ 0 bibliography         resolve_references         resolve   <- evt_b162fc2c09b8 | 34 referencias auditadas (existencia + retractacion)
+ 0 planner_router       decompose_subquestions     transform <- evt_dbef70c6c578 | 19 subpreguntas creadas desde 15 afirmaciones
+ 0 stopper_critic       evaluate_stop              decide_stop <- evt_101532f26aab | continuar: continue
+ 0 planner_router       score_subquestions         transform <- evt_13afec816bed | Seleccionada sq_9402d933c0f1 (prioridad 0.975, internal_consistency)
+ 0 planner_router       bandit_select              route     <- evt_74b5a9407879 | Ruteo -> document_segments (contextual_thompson)
+ 0 retriever_ranker     lexical_bm25               retrieve  <- evt_048dd024557f | 24 candidatos de document_segments
+ 0 retriever_ranker     dense_search               retrieve  <- evt_ff1cc3b4648b | Embeddings densos de 24 candidatos
+ 0 retriever_ranker     rrf_fusion                 transform <- evt_333ce458325c | Fusionados 10 hits BM25 + 10 densos -> 14 unicos (k=60)
+ 0 retriever_ranker     mmr_and_novelty            transform <- evt_a13fb21a26d4 | MMR (lambda=0.7) -> 5 evidencias; novedad vs memoria previa
+ 0 verifier_synthesizer read_evidence_context      read      <- evt_597604d8dd67 | Contexto: 5 evidencias, 1 afirmaciones
+ 0 verifier_synthesizer nli_evaluate               verify    <- evt_fdcdc85d87bb | NLI + alineacion de alcance sobre 5 evidencias
+ 0 verifier_synthesizer dempster_shafer_combine    transform <- evt_392b31c4ac33 | D-S: m(S)=0.35 m(C)=0.01 m(Omega)=0.64, K=0.00, H=1.01 bits (1 fuentes independientes)
+ 0 verifier_synthesizer classify_contradictions    verify    <- evt_43289560fb30 | 0 contradicciones registradas
+ 0 verifier_synthesizer synthesize_assessment      synthesize <- evt_a7fce600b5a8 | Afirmacion clm_f367ac3e19b3: insufficient_evidence, confianza 0.36
+ 1 stopper_critic       evaluate_stop              decide_stop <- evt_f8299e7cd912 | continuar: continue
+ 0 planner_router       score_subquestions         transform <- evt_b45c4ea93f41 | Seleccionada sq_8f4e981c03e1 (prioridad 0.975, literature_validation)
+ 0 planner_router       bandit_select              route     <- evt_8ba3d8865cc4 | Ruteo -> web_search (contextual_thompson)
+ 1 retriever_ranker     lexical_bm25               retrieve  <- evt_bff5e9456e18 | 8 candidatos de web_search
+ 1 retriever_ranker     dense_search               retrieve  <- evt_c195babb66a7 | Embeddings densos de 8 candidatos
+ 1 retriever_ranker     rrf_fusion                 transform <- evt_c4a03e5ad487 | Fusionados 8 hits BM25 + 8 densos -> 8 unicos (k=60)
+ 1 retriever_ranker     mmr_and_novelty            transform <- evt_306f99fe6b23 | MMR (lambda=0.7) -> 4 evidencias; novedad vs memoria previa
+ 1 verifier_synthesizer read_evidence_context      read      <- evt_dea0b026a647 | Contexto: 4 evidencias, 1 afirmaciones
+ 1 verifier_synthesizer nli_evaluate               verify    <- evt_7840f48ac4fe | NLI + alineacion de alcance sobre 4 evidencias
+ 1 verifier_synthesizer dempster_shafer_combine    transform <- evt_fda5142701f0 | D-S: m(S)=0.37 m(C)=0.01 m(Omega)=0.62, K=0.00, H=0.07 bits (5 fuentes independientes)
+ 1 verifier_synthesizer classify_contradictions    verify    <- evt_e5ee7703abcd | 0 contradicciones registradas
+ 1 verifier_synthesizer synthesize_assessment      synthesize <- evt_48a35c853e54 | Afirmacion clm_f367ac3e19b3: insufficient_evidence, confianza 0.38
+ 2 stopper_critic       evaluate_stop              decide_stop <- evt_3ce66fe8951b | continuar: continue
+ 0 planner_router       score_subquestions         transform <- evt_2c94b6630c29 | Seleccionada sq_6764446e519a (prioridad 0.950, internal_consistency)
+ 0 planner_router       bandit_select              route     <- evt_6a728ce98dde | Ruteo -> document_segments (contextual_thompson)
+ 2 retriever_ranker     lexical_bm25               retrieve  <- evt_c48520c80b19 | 24 candidatos de document_segments
+ 2 retriever_ranker     dense_search               retrieve  <- evt_cd003b0fe053 | Embeddings densos de 24 candidatos
+ 2 retriever_ranker     rrf_fusion                 transform <- evt_2b822461aacb | Fusionados 10 hits BM25 + 10 densos -> 14 unicos (k=60)
+ 2 retriever_ranker     mmr_and_novelty            transform <- evt_f776ee72b10f | MMR (lambda=0.7) -> 5 evidencias; novedad vs memoria previa
+ 2 verifier_synthesizer read_evidence_context      read      <- evt_fb0ebd1bf58b | Contexto: 5 evidencias, 1 afirmaciones
+ 2 verifier_synthesizer nli_evaluate               verify    <- evt_0d6e7a1b6b01 | NLI + alineacion de alcance sobre 5 evidencias
+ 2 verifier_synthesizer dempster_shafer_combine    transform <- evt_ce419840a0e6 | D-S: m(S)=0.37 m(C)=0.00 m(Omega)=0.63, K=0.00, H=0.76 bits (1 fuentes independientes)
+ 2 verifier_synthesizer classify_contradictions    verify    <- evt_ba19290e0aa0 | 0 contradicciones registradas
+ 2 verifier_synthesizer synthesize_assessment      synthesize <- evt_76fff3f5c5e6 | Afirmacion clm_ded6065af455: insufficient_evidence, confianza 0.37
+ 3 stopper_critic       evaluate_stop              decide_stop <- evt_22555e8d589d | continuar: continue
+ 0 planner_router       score_subquestions         transform <- evt_54727d2f57eb | Seleccionada sq_e0c49ebc829c (prioridad 0.850, citation_verification)
+ 0 planner_router       bandit_select              route     <- evt_b3129ae616be | Ruteo -> cited_work_fulltext (contextual_thompson)
+ 3 retriever_ranker     lexical_bm25               retrieve  <- evt_9bd37f223f53 | 15 candidatos de cited_work_fulltext
+ 3 retriever_ranker     dense_search               retrieve  <- evt_781e9f3f8da2 | Embeddings densos de 15 candidatos
+ 3 retriever_ranker     rrf_fusion                 transform <- evt_ae52319697ad | Fusionados 15 hits BM25 + 15 densos -> 15 unicos (k=60)
+ 3 retriever_ranker     mmr_and_novelty            transform <- evt_a419da9b0228 | MMR (lambda=0.7) -> 4 evidencias; novedad vs memoria previa
+ 3 verifier_synthesizer read_evidence_context      read      <- evt_358b193b5d3d | Pasajes del trabajo citado: 4
+ 3 verifier_synthesizer citation_fidelity          verify    <- evt_37a6ea37d3c1 | Fidelidad de ref_fabdc68d350b: faithful (acceso full_text)
+ 3 verifier_synthesizer synthesize_assessment      synthesize <- evt_1915e7e9aa21 | insufficient_evidence (fidelidad=faithful)
+ 4 stopper_critic       evaluate_stop              decide_stop <- evt_f81eb83fd768 | continuar: continue
+ 0 planner_router       score_subquestions         transform <- evt_f6267eac69eb | Seleccionada sq_762c323787d3 (prioridad 0.950, literature_validation)
+ 0 planner_router       bandit_select              route     <- evt_c4a216ece953 | Ruteo -> academic_corpus (contextual_thompson)
+ 4 retriever_ranker     lexical_bm25               retrieve  <- evt_0cde2c9c2ebc | 15 candidatos de academic_corpus
+ 4 retriever_ranker     dense_search               retrieve  <- evt_22b74e8d2a29 | Embeddings densos de 15 candidatos
+ 4 retriever_ranker     rrf_fusion                 transform <- evt_2460ee2d207f | Fusionados 15 hits BM25 + 15 densos -> 15 unicos (k=60)
+ 4 retriever_ranker     mmr_and_novelty            transform <- evt_16b688908aa7 | MMR (lambda=0.7) -> 5 evidencias; novedad vs memoria previa
+ 4 verifier_synthesizer read_evidence_context      read      <- evt_4311d05f95af | Contexto: 5 evidencias, 1 afirmaciones
+ 4 verifier_synthesizer nli_evaluate               verify    <- evt_652ec496da48 | NLI + alineacion de alcance sobre 5 evidencias
+ 4 verifier_synthesizer dempster_shafer_combine    transform <- evt_84a82aafd234 | D-S: m(S)=0.38 m(C)=0.00 m(Omega)=0.62, K=0.00, H=0.03 bits (6 fuentes independientes)
+ 4 verifier_synthesizer classify_contradictions    verify    <- evt_a1c364b6eb62 | 0 contradicciones registradas
+ 4 verifier_synthesizer synthesize_assessment      synthesize <- evt_e30f5062e5b2 | Afirmacion clm_ded6065af455: insufficient_evidence, confianza 0.38
+ 5 stopper_critic       evaluate_stop              decide_stop <- evt_1d898fb756fd | continuar: continue
+ 0 planner_router       score_subquestions         transform <- evt_6a9d544e82de | Seleccionada sq_e5aa438df285 (prioridad 0.900, internal_consistency)
+ 0 planner_router       bandit_select              route     <- evt_5ac4f3ddaec7 | Ruteo -> document_segments (contextual_thompson)
+ 5 retriever_ranker     lexical_bm25               retrieve  <- evt_ee327a5c1443 | 24 candidatos de document_segments
+ 5 retriever_ranker     dense_search               retrieve  <- evt_1c35cd4f4d2e | Embeddings densos de 24 candidatos
+ 5 retriever_ranker     rrf_fusion                 transform <- evt_902404df3040 | Fusionados 10 hits BM25 + 10 densos -> 12 unicos (k=60)
+ 5 retriever_ranker     mmr_and_novelty            transform <- evt_f146f77a3406 | MMR (lambda=0.7) -> 5 evidencias; novedad vs memoria previa
+ 5 verifier_synthesizer read_evidence_context      read      <- evt_192351af3ae0 | Contexto: 5 evidencias, 1 afirmaciones
+ 5 verifier_synthesizer nli_evaluate               verify    <- evt_dd9a401ad462 | NLI + alineacion de alcance sobre 5 evidencias
+ 5 verifier_synthesizer dempster_shafer_combine    transform <- evt_ec90a512dca6 | D-S: m(S)=0.43 m(C)=0.02 m(Omega)=0.56, K=0.00, H=1.14 bits (1 fuentes independientes)
+ 5 verifier_synthesizer classify_contradictions    verify    <- evt_3deea9990c1d | 0 contradicciones registradas
+ 5 verifier_synthesizer synthesize_assessment      synthesize <- evt_9561ed0f82dd | Afirmacion clm_e19c94740f33: insufficient_evidence, confianza 0.44
+ 6 stopper_critic       evaluate_stop              decide_stop <- evt_b0b4b2e74212 | continuar: continue
+ 0 planner_router       score_subquestions         transform <- evt_cce8c54dd03a | Seleccionada sq_c48b8a6add0e (prioridad 0.900, literature_validation)
+ 0 planner_router       bandit_select              route     <- evt_c5aa6dfe4f89 | Ruteo -> academic_corpus (contextual_thompson)
+ 6 retriever_ranker     lexical_bm25               retrieve  <- evt_bbaa7cc921a0 | 15 candidatos de academic_corpus
+ 6 retriever_ranker     dense_search               retrieve  <- evt_63e937794525 | Embeddings densos de 15 candidatos
+ 6 retriever_ranker     rrf_fusion                 transform <- evt_bd5f9e783a36 | Fusionados 15 hits BM25 + 15 densos -> 15 unicos (k=60)
+ 6 retriever_ranker     mmr_and_novelty            transform <- evt_d7c67b9d1661 | MMR (lambda=0.7) -> 5 evidencias; novedad vs memoria previa
+ 6 verifier_synthesizer read_evidence_context      read      <- evt_94ef33760cb3 | Contexto: 5 evidencias, 1 afirmaciones
+ 6 verifier_synthesizer nli_evaluate               verify    <- evt_5d313556c90f | NLI + alineacion de alcance sobre 5 evidencias
+ 6 verifier_synthesizer dempster_shafer_combine    transform <- evt_33b577151327 | D-S: m(S)=0.43 m(C)=0.02 m(Omega)=0.55, K=0.00, H=0.03 bits (6 fuentes independientes)
+ 6 verifier_synthesizer classify_contradictions    verify    <- evt_34a9ff24f635 | 0 contradicciones registradas
+ 6 verifier_synthesizer synthesize_assessment      synthesize <- evt_9551a2adfcb0 | Afirmacion clm_e19c94740f33: partially_supported, confianza 0.45
+ 7 stopper_critic       evaluate_stop              decide_stop <- evt_ee4b4cb89f51 | continuar: continue
+ 0 planner_router       score_subquestions         transform <- evt_eefa6481c0e4 | Seleccionada sq_6185367f6f90 (prioridad 0.825, citation_verification)
+ 0 planner_router       bandit_select              route     <- evt_8df6cbbba75d | Ruteo -> cited_work_fulltext (contextual_thompson)
+ 7 retriever_ranker     lexical_bm25               retrieve  <- evt_cdfb5116ae74 | 30 candidatos de cited_work_fulltext
+ 7 retriever_ranker     dense_search               retrieve  <- evt_d79326834a5f | Embeddings densos de 30 candidatos
+ 7 retriever_ranker     rrf_fusion                 transform <- evt_1bd35da67625 | Fusionados 15 hits BM25 + 15 densos -> 22 unicos (k=60)
+ 7 retriever_ranker     mmr_and_novelty            transform <- evt_003ff8d1e54e | MMR (lambda=0.7) -> 4 evidencias; novedad vs memoria previa
+ 7 verifier_synthesizer read_evidence_context      read      <- evt_3fad571c4851 | Pasajes del trabajo citado: 4
+ 7 verifier_synthesizer citation_fidelity          verify    <- evt_603f2d843545 | Fidelidad de ref_884ba0e027d5: overstated (acceso full_text)
+ 7 verifier_synthesizer synthesize_assessment      synthesize <- evt_193e7ad14668 | insufficient_evidence (fidelidad=overstated)
+ 8 stopper_critic       evaluate_stop              decide_stop <- evt_4c21ef380348 | continuar: continue
+ 0 planner_router       score_subquestions         transform <- evt_f46a3696465b | Seleccionada sq_13889e908256 (prioridad 0.900, internal_consistency)
+ 0 planner_router       bandit_select              route     <- evt_9bc116a0080a | Ruteo -> document_segments (contextual_thompson)
+ 8 retriever_ranker     lexical_bm25               retrieve  <- evt_ca2197c51d4f | 24 candidatos de document_segments
+ 8 retriever_ranker     dense_search               retrieve  <- evt_9dec82f21b86 | Embeddings densos de 24 candidatos
+ 8 retriever_ranker     rrf_fusion                 transform <- evt_fe8c85b55944 | Fusionados 10 hits BM25 + 10 densos -> 16 unicos (k=60)
+ 8 retriever_ranker     mmr_and_novelty            transform <- evt_b93f6f1abc3f | MMR (lambda=0.7) -> 5 evidencias; novedad vs memoria previa
+ 8 verifier_synthesizer read_evidence_context      read      <- evt_697c385d7d5a | Contexto: 5 evidencias, 1 afirmaciones
+ 8 verifier_synthesizer nli_evaluate               verify    <- evt_27f7c5525d17 | NLI + alineacion de alcance sobre 5 evidencias
+ 8 verifier_synthesizer dempster_shafer_combine    transform <- evt_a9031406cd4d | D-S: m(S)=0.40 m(C)=0.03 m(Omega)=0.57, K=0.00, H=0.86 bits (1 fuentes independientes)
+ 8 verifier_synthesizer classify_contradictions    verify    <- evt_e9ab4ab36bd8 | 0 contradicciones registradas
+ 8 verifier_synthesizer synthesize_assessment      synthesize <- evt_7824cf8e4b94 | Afirmacion clm_4bade65f38ab: insufficient_evidence, confianza 0.43
+ 9 stopper_critic       evaluate_stop              decide_stop <- evt_74e276539ec6 | continuar: continue
+ 0 planner_router       score_subquestions         transform <- evt_342ec9e4d537 | Seleccionada sq_3fcc2962e425 (prioridad 0.900, literature_validation)
+ 0 planner_router       bandit_select              route     <- evt_e88531991cff | Ruteo -> cited_work_fulltext (contextual_thompson)
+ 9 retriever_ranker     lexical_bm25               retrieve  <- evt_177cf006f035 | 0 candidatos de cited_work_fulltext
+ 9 retriever_ranker     empty_fetch                retrieve  <- evt_d14a74922877 | 0 candidatos en cited_work_fulltext tras relajar la consulta a los 3 terminos de mayor IDF
+ 0 planner_router       bandit_select              route     <- evt_4cf64e475763 | Ruteo -> academic_corpus (contextual_thompson)
+ 9 retriever_ranker     lexical_bm25               retrieve  <- evt_9e7284ad9fe0 | 15 candidatos de academic_corpus
+ 9 retriever_ranker     dense_search               retrieve  <- evt_36bf1ab4344e | Embeddings densos de 15 candidatos
+ 9 retriever_ranker     rrf_fusion                 transform <- evt_bd3207fcf6ad | Fusionados 15 hits BM25 + 15 densos -> 15 unicos (k=60)
+ 9 retriever_ranker     mmr_and_novelty            transform <- evt_1440fb842448 | MMR (lambda=0.7) -> 5 evidencias; novedad vs memoria previa
+ 9 verifier_synthesizer read_evidence_context      read      <- evt_ff0fc9e76484 | Contexto: 5 evidencias, 1 afirmaciones
+ 9 verifier_synthesizer nli_evaluate               verify    <- evt_956786be0a86 | NLI + alineacion de alcance sobre 5 evidencias
+ 9 verifier_synthesizer dempster_shafer_combine    transform <- evt_381711531d62 | D-S: m(S)=0.42 m(C)=0.03 m(Omega)=0.56, K=0.00, H=0.05 bits (6 fuentes independientes)
+ 9 verifier_synthesizer classify_contradictions    verify    <- evt_e323abfb3ea8 | 0 contradicciones registradas
+ 9 verifier_synthesizer synthesize_assessment      synthesize <- evt_e7c648cdc7d0 | Afirmacion clm_4bade65f38ab: insufficient_evidence, confianza 0.44
+10 stopper_critic       evaluate_stop              decide_stop <- evt_36bee95c836b | continuar: continue
+ 0 planner_router       score_subquestions         transform <- evt_cb9c8132a48d | Seleccionada sq_e6fd693e3504 (prioridad 0.875, method_rigor)
+ 0 planner_router       bandit_select              route     <- evt_19288ebe0320 | Ruteo -> web_search (contextual_thompson)
+10 retriever_ranker     lexical_bm25               retrieve  <- evt_0a7d621c7a1b | 8 candidatos de web_search
+10 retriever_ranker     dense_search               retrieve  <- evt_95d158497d6d | Embeddings densos de 8 candidatos
+10 retriever_ranker     rrf_fusion                 transform <- evt_c76cfe841f9a | Fusionados 8 hits BM25 + 8 densos -> 8 unicos (k=60)
+10 retriever_ranker     mmr_and_novelty            transform <- evt_c96e03d39e5a | MMR (lambda=0.7) -> 4 evidencias; novedad vs memoria previa
+10 verifier_synthesizer read_evidence_context      read      <- evt_8b8c79afe206 | Contexto: 4 evidencias, 1 afirmaciones
+10 verifier_synthesizer nli_evaluate               verify    <- evt_47df67827c0e | NLI + alineacion de alcance sobre 4 evidencias
+10 verifier_synthesizer dempster_shafer_combine    transform <- evt_122e0c72222e | D-S: m(S)=0.01 m(C)=0.01 m(Omega)=0.98, K=0.00, H=0.04 bits (4 fuentes independientes)
+10 verifier_synthesizer classify_contradictions    verify    <- evt_49bd8feed3c5 | 0 contradicciones registradas
+10 verifier_synthesizer synthesize_assessment      synthesize <- evt_114d6c762aac | Afirmacion clm_652ae15c7b78: insufficient_evidence, confianza 0.02
+11 stopper_critic       evaluate_stop              decide_stop <- evt_6186ddd17448 | continuar: continue
+ 0 planner_router       score_subquestions         transform <- evt_faaac3a45cb7 | Seleccionada sq_012316acdac9 (prioridad 0.775, citation_verification)
+ 0 planner_router       bandit_select              route     <- evt_6ba4620708cd | Ruteo -> web_search (contextual_thompson)
+11 retriever_ranker     lexical_bm25               retrieve  <- evt_cc11d97405dc | 8 candidatos de web_search
+11 retriever_ranker     dense_search               retrieve  <- evt_cb6aed44fd90 | Embeddings densos de 8 candidatos
+11 retriever_ranker     rrf_fusion                 transform <- evt_ef7f36171dc3 | Fusionados 8 hits BM25 + 8 densos -> 8 unicos (k=60)
+11 retriever_ranker     mmr_and_novelty            transform <- evt_397e2063949a | MMR (lambda=0.7) -> 4 evidencias; novedad vs memoria previa
+11 verifier_synthesizer read_evidence_context      read      <- evt_95d0af73089e | Pasajes del trabajo citado: 4
+11 verifier_synthesizer citation_fidelity          verify    <- evt_7cc35138d09c | Fidelidad de ref_f7a0346f2f4a: unverifiable_paywall (acceso metadata_only)
+11 verifier_synthesizer synthesize_assessment      synthesize <- evt_a944cf130f6a | insufficient_evidence (fidelidad=unverifiable_paywall)
+12 stopper_critic       evaluate_stop              decide_stop <- evt_9f8448c8e655 | continuar: continue
+ 0 planner_router       score_subquestions         transform <- evt_e4ffa744c654 | Seleccionada sq_e410edfb46f7 (prioridad 0.875, method_rigor)
+ 0 planner_router       bandit_select              route     <- evt_8d985a9b4294 | Ruteo -> academic_corpus (contextual_thompson)
+12 retriever_ranker     lexical_bm25               retrieve  <- evt_5cfc98fc26c3 | 15 candidatos de academic_corpus
+12 retriever_ranker     dense_search               retrieve  <- evt_6b7b77632add | Embeddings densos de 15 candidatos
+12 retriever_ranker     rrf_fusion                 transform <- evt_4f2dff32cd48 | Fusionados 15 hits BM25 + 15 densos -> 15 unicos (k=60)
+12 retriever_ranker     mmr_and_novelty            transform <- evt_3142f93e0f7d | MMR (lambda=0.7) -> 5 evidencias; novedad vs memoria previa
+12 verifier_synthesizer read_evidence_context      read      <- evt_e37417309627 | Contexto: 5 evidencias, 1 afirmaciones
+12 verifier_synthesizer nli_evaluate               verify    <- evt_c5741cb449f9 | NLI + alineacion de alcance sobre 5 evidencias
+12 verifier_synthesizer dempster_shafer_combine    transform <- evt_ce9ff7dbb3ef | D-S: m(S)=0.04 m(C)=0.00 m(Omega)=0.96, K=0.00, H=0.07 bits (5 fuentes independientes)
+12 verifier_synthesizer classify_contradictions    verify    <- evt_75836ce75dbe | 0 contradicciones registradas
+12 verifier_synthesizer synthesize_assessment      synthesize <- evt_0f9fd727fab2 | Afirmacion clm_5a5b7d0fda0f: insufficient_evidence, confianza 0.04
+13 stopper_critic       evaluate_stop              decide_stop <- evt_76b2a1638268 | continuar: continue
+ 0 planner_router       score_subquestions         transform <- evt_ed4a9af3c671 | Seleccionada sq_9402d933c0f1 (prioridad 0.866, internal_consistency)
+ 0 planner_router       bandit_select              route     <- evt_827b9396de8b | Ruteo -> document_segments (contextual_thompson)
+13 retriever_ranker     lexical_bm25               retrieve  <- evt_430a6494afd2 | 19 candidatos de document_segments
+13 retriever_ranker     dense_search               retrieve  <- evt_e0f52b7fd571 | Embeddings densos de 19 candidatos
+13 retriever_ranker     rrf_fusion                 transform <- evt_dcee37d0746a | Fusionados 10 hits BM25 + 10 densos -> 13 unicos (k=60)
+13 retriever_ranker     mmr_and_novelty            transform <- evt_3367a8c5c304 | MMR (lambda=0.7) -> 5 evidencias; novedad vs memoria previa
+13 verifier_synthesizer read_evidence_context      read      <- evt_c804c0e28540 | Contexto: 5 evidencias, 1 afirmaciones
+13 verifier_synthesizer nli_evaluate               verify    <- evt_b2a4360d242c | NLI + alineacion de alcance sobre 5 evidencias
+13 verifier_synthesizer dempster_shafer_combine    transform <- evt_c327a08a83c1 | D-S: m(S)=0.37 m(C)=0.01 m(Omega)=0.62, K=0.00, H=0.62 bits (5 fuentes independientes)
+13 verifier_synthesizer classify_contradictions    verify    <- evt_e63ce46384dd | 0 contradicciones registradas
+13 verifier_synthesizer synthesize_assessment      synthesize <- evt_68f946edeec1 | Afirmacion clm_f367ac3e19b3: insufficient_evidence, confianza 0.38
+14 stopper_critic       evaluate_stop              decide_stop <- evt_94f53698d752 | continuar: continue
+ 0 planner_router       score_subquestions         transform <- evt_b67320da8ee3 | Seleccionada sq_a2679fc8f4cc (prioridad 0.850, method_rigor)
+ 0 planner_router       bandit_select              route     <- evt_914a65e08ac9 | Ruteo -> academic_corpus (contextual_thompson)
+14 retriever_ranker     lexical_bm25               retrieve  <- evt_bfbdb3ab5357 | 15 candidatos de academic_corpus
+14 retriever_ranker     dense_search               retrieve  <- evt_298a567ab819 | Embeddings densos de 15 candidatos
+14 retriever_ranker     rrf_fusion                 transform <- evt_c72d78928c35 | Fusionados 15 hits BM25 + 15 densos -> 15 unicos (k=60)
+14 retriever_ranker     mmr_and_novelty            transform <- evt_77c67b5c5bef | MMR (lambda=0.7) -> 5 evidencias; novedad vs memoria previa
+14 verifier_synthesizer read_evidence_context      read      <- evt_b031e80096b0 | Contexto: 5 evidencias, 1 afirmaciones
+14 verifier_synthesizer nli_evaluate               verify    <- evt_9db3890fcfb1 | NLI + alineacion de alcance sobre 5 evidencias
+14 verifier_synthesizer dempster_shafer_combine    transform <- evt_ee468494ede4 | D-S: m(S)=0.01 m(C)=0.00 m(Omega)=0.99, K=0.00, H=0.01 bits (5 fuentes independientes)
+14 verifier_synthesizer classify_contradictions    verify    <- evt_d75208b620c8 | 0 contradicciones registradas
+14 verifier_synthesizer synthesize_assessment      synthesize <- evt_7285dab05715 | Afirmacion clm_b4a79410963a: insufficient_evidence, confianza 0.01
+15 stopper_critic       evaluate_stop              decide_stop <- evt_ee5c04a3db2f | continuar: continue
+ 0 planner_router       score_subquestions         transform <- evt_3999b04c9d9c | Seleccionada sq_edb668d50eab (prioridad 0.725, citation_verification)
+ 0 planner_router       bandit_select              route     <- evt_d5bd7c5adffd | Ruteo -> cited_work_fulltext (contextual_thompson)
+15 retriever_ranker     lexical_bm25               retrieve  <- evt_68da4918b16e | 0 candidatos de cited_work_fulltext
+15 retriever_ranker     empty_fetch                retrieve  <- evt_a0df27facc31 | 0 candidatos en cited_work_fulltext tras relajar la consulta a los 3 terminos de mayor IDF
+ 0 planner_router       bandit_select              route     <- evt_c40c39675a0c | Ruteo -> web_search (contextual_thompson)
+15 retriever_ranker     lexical_bm25               retrieve  <- evt_92075b1f650b | 8 candidatos de web_search
+15 retriever_ranker     dense_search               retrieve  <- evt_9474a9ceb5cd | Embeddings densos de 8 candidatos
+15 retriever_ranker     rrf_fusion                 transform <- evt_5bec4fe82300 | Fusionados 8 hits BM25 + 8 densos -> 8 unicos (k=60)
+15 retriever_ranker     mmr_and_novelty            transform <- evt_9ddab1c0c57d | MMR (lambda=0.7) -> 4 evidencias; novedad vs memoria previa
+15 verifier_synthesizer read_evidence_context      read      <- evt_9ef3e71e89ad | Pasajes del trabajo citado: 4
+15 verifier_synthesizer citation_fidelity          verify    <- evt_cf9c96fb2d1f | Fidelidad de ref_d1a9d7c9e406: unverifiable_paywall (acceso metadata_only)
+15 verifier_synthesizer synthesize_assessment      synthesize <- evt_b44f7e41116d | insufficient_evidence (fidelidad=unverifiable_paywall)
+16 stopper_critic       evaluate_stop              decide_stop <- evt_0da5b99f4baf | continuar: continue
+ 0 planner_router       score_subquestions         transform <- evt_2bab276fe306 | Seleccionada sq_9402d933c0f1 (prioridad 0.789, internal_consistency)
+ 0 planner_router       bandit_select              route     <- evt_925a77c4a21a | Ruteo -> document_segments (contextual_thompson)
+16 retriever_ranker     lexical_bm25               retrieve  <- evt_d7e21cb2b600 | 14 candidatos de document_segments
+16 retriever_ranker     dense_search               retrieve  <- evt_a6027186e35a | Embeddings densos de 14 candidatos
+16 retriever_ranker     rrf_fusion                 transform <- evt_7355fb3bc73e | Fusionados 10 hits BM25 + 10 densos -> 14 unicos (k=60)
+16 retriever_ranker     mmr_and_novelty            transform <- evt_b1d622b7dbc7 | MMR (lambda=0.7) -> 5 evidencias; novedad vs memoria previa
+16 verifier_synthesizer read_evidence_context      read      <- evt_e40d447747bd | Contexto: 5 evidencias, 1 afirmaciones
+16 verifier_synthesizer nli_evaluate               verify    <- evt_f137fad1385d | NLI + alineacion de alcance sobre 5 evidencias
+16 verifier_synthesizer dempster_shafer_combine    transform <- evt_dd176a405736 | D-S: m(S)=0.37 m(C)=0.01 m(Omega)=0.62, K=0.00, H=0.70 bits (5 fuentes independientes)
+16 verifier_synthesizer classify_contradictions    verify    <- evt_663f229ad891 | 0 contradicciones registradas
+16 verifier_synthesizer synthesize_assessment      synthesize <- evt_02c26fc94065 | Afirmacion clm_f367ac3e19b3: insufficient_evidence, confianza 0.38
+17 stopper_critic       evaluate_stop              decide_stop <- evt_cfb92ffbdd74 | continuar: continue
+ 0 planner_router       score_subquestions         transform <- evt_58e55be682c4 | Seleccionada sq_e6fd693e3504 (prioridad 0.763, method_rigor)
+ 0 planner_router       bandit_select              route     <- evt_97786bf13354 | Ruteo -> academic_corpus (contextual_thompson)
+17 retriever_ranker     lexical_bm25               retrieve  <- evt_a4ba8c4db94a | 7 candidatos de academic_corpus
+17 retriever_ranker     dense_search               retrieve  <- evt_c5645ea62468 | Embeddings densos de 7 candidatos
+17 retriever_ranker     rrf_fusion                 transform <- evt_72a680eaada3 | Fusionados 7 hits BM25 + 7 densos -> 7 unicos (k=60)
+17 retriever_ranker     mmr_and_novelty            transform <- evt_04361a9cbecc | MMR (lambda=0.7) -> 5 evidencias; novedad vs memoria previa
+17 verifier_synthesizer read_evidence_context      read      <- evt_0529dffab3e2 | Contexto: 5 evidencias, 1 afirmaciones
+17 verifier_synthesizer nli_evaluate               verify    <- evt_5f1b83acdcba | NLI + alineacion de alcance sobre 5 evidencias
+17 verifier_synthesizer dempster_shafer_combine    transform <- evt_1c9115e3ca30 | D-S: m(S)=0.02 m(C)=0.01 m(Omega)=0.98, K=0.00, H=0.02 bits (9 fuentes independientes)
+17 verifier_synthesizer classify_contradictions    verify    <- evt_dd52928ea050 | 0 contradicciones registradas
+17 verifier_synthesizer synthesize_assessment      synthesize <- evt_7e1971affff3 | Afirmacion clm_652ae15c7b78: insufficient_evidence, confianza 0.02
+18 stopper_critic       evaluate_stop              decide_stop <- evt_3011cf17f66e | PARAR: hard_budget step 18 >= max_steps 18
+18 stopper_critic       compile_verdict            synthesize <- evt_76ecd8e6179f | Dictamen: inconclusive (confianza 0.19)
+```
+
+
+LLM: 21 llamadas, ~114093 tokens, coste $0.6443, 1372 s

@@ -1,0 +1,43 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "culsans-research"
+version = "0.1.0"
+description = "Verificacion de veracidad de documentos cientificos y contraste de sus fuentes"
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.11"
+dependencies = ["pydantic>=2.6", "numpy", "scipy", "jinja2", "pyyaml"]
+
+[project.scripts]
+culsans = "culsans_research.cli:main"
+
+[project.optional-dependencies]
+dev = ["pytest", "pytest-asyncio", "hypothesis", "ruff", "mypy", "fpdf2", "pillow"]
+db = ["sqlalchemy>=2.0"]
+llm = ["anthropic>=0.40"]
+pdf = ["pypdf>=4", "pillow"]
+sources = ["httpx>=0.27", "tenacity>=8"]
+embeddings = ["sentence-transformers>=3"]
+readers = ["pymupdf4llm", "docling"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/culsans_research"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"src/culsans_research/prompts/v1" = "culsans_research/prompts/v1"
+"src/culsans_research/pricing.yaml" = "culsans_research/pricing.yaml"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+pythonpath = ["src"]
+markers = ["real_llm: corre contra el LLM real (desactivado por defecto; use -m real_llm)"]
+addopts = "-m 'not real_llm'"
+
+[tool.ruff]
+line-length = 110
+src = ["src", "tests"]

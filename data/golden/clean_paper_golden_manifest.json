@@ -1,0 +1,48 @@
+{
+  "source": "clean_paper.md",
+  "clean_sha256": "bad1a88c4d4c976232be1e29e33e2eba7455732f8292fab42f6800135cb06515",
+  "perturbed_sha256": "107fb0c74f0b5110ace1f7a228e8527697e38900701b45691e5e7c80a8581d79",
+  "errors": [
+    {
+      "id": "E1",
+      "kind": "numeric_mismatch",
+      "severity": "high",
+      "original": "120",
+      "perturbed": "150",
+      "detail": {
+        "table_value": "120",
+        "conclusion_value": "150",
+        "conclusion_context": "ecision de 0.91 en el conjunto A, con N=120 muestras, y mantiene la"
+      }
+    },
+    {
+      "id": "E2",
+      "kind": "retracted_citation",
+      "severity": "critical",
+      "original": "",
+      "perturbed": "[6] Wakefield, A. J., Murch, S. H., Anthony, A. (1998). Ileal-lymphoid-nodular hyperplasia, non-specific colitis, and pervasive developmental disorder in children. The Lancet. doi:10.1016/S0140-6736(97)11096-0",
+      "detail": {
+        "doi": "10.1016/S0140-6736(97)11096-0",
+        "marker": "[6]",
+        "sentence": "Esto confirma hallazgos previos [6].",
+        "source": "Crossref / Retraction Watch (verificar)"
+      }
+    },
+    {
+      "id": "E3",
+      "kind": "inverted_attribution",
+      "severity": "high",
+      "original": "El metodo Z mejora la precision respecto al estado del arte [1].",
+      "perturbed": "El metodo Z empeora la precision respecto al estado del arte [1].",
+      "detail": {
+        "marker": "[1]",
+        "from": "mejora",
+        "to": "empeora"
+      }
+    }
+  ],
+  "gray_refs": [
+    "[4]",
+    "[5]"
+  ]
+}

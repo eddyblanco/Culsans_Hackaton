@@ -1,0 +1,13 @@
+# Precios en USD por millon de tokens (entrada / salida). Unica fuente de verdad de costes (v3.1 B5).
+# El modelo se elige con CULSANS_LLM_MODEL; se usa la primera clave cuyo texto aparezca en el nombre del modelo.
+default:
+  input: 3.0
+  output: 15.0
+models:
+  sonnet-5: {input: 2.0, output: 10.0}   # Claude Sonnet 5 / 5.5 (verificado 2026-12-08; batch 1 / 5)
+  sonnet: {input: 3.0, output: 15.0}
+  opus: {input: 15.0, output: 75.0}
+  haiku: {input: 1.0, output: 5.0}
+  ollama: {input: 0.0, output: 0.0}   # modelo local
+  local: {input: 0.0, output: 0.0}
+  mock: {input: 0.0, output: 0.0}

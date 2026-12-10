@@ -1,0 +1,45 @@
+{
+  "source": "D19-1410_sentence-bert.pdf",
+  "clean_sha256": "8831262d38b6279c0748495dd8aaa20bdc6f890ff34baf023b56e479427e097a",
+  "perturbed_sha256": "d06ae639ff61761947b5f002ee5108ba58e482e35b5d5c48d400ecac54b3cb86",
+  "errors": [
+    {
+      "id": "E1",
+      "kind": "numeric_mismatch",
+      "severity": "high",
+      "original": "55%",
+      "perturbed": "69%",
+      "detail": {
+        "table_value": "55%",
+        "conclusion_value": "69%",
+        "conclusion_context": "bout 9% faster than InferSent and about 55% faster than Universal Se"
+      }
+    },
+    {
+      "id": "E2",
+      "kind": "retracted_citation",
+      "severity": "critical",
+      "original": "",
+      "perturbed": "[1] Wakefield, A. J., Murch, S. H., Anthony, A. (1998). Ileal-lymphoid-nodular hyperplasia, non-specific colitis, and pervasive developmental disorder in children. The Lancet. doi:10.1016/S0140-6736(97)11096-0",
+      "detail": {
+        "doi": "10.1016/S0140-6736(97)11096-0",
+        "marker": "[1]",
+        "sentence": "This confirms earlier findings [1].",
+        "source": "Crossref / Retraction Watch (verificar)"
+      }
+    },
+    {
+      "id": "E3",
+      "kind": "inverted_attribution",
+      "severity": "high",
+      "original": "RoBERTa (Liu et al., 2019) showed, that the performance of BERT can further improved by small adaptations to the pre-training process.",
+      "perturbed": "RoBERTa (Liu et al., 2019) showed, that the performance of BERT can further degraded by small adaptations to the pre-training process.",
+      "detail": {
+        "marker": "(Liu et al., 2019)",
+        "from": "improved",
+        "to": "degraded"
+      }
+    }
+  ],
+  "gray_refs": []
+}
